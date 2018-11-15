@@ -1,1 +1,5 @@
 ## A list of Pybaseball functions that details there inputs and outputs
+
+[playerIid_lookup](https://github.com/QMIND-Team/Sabermetrics/wiki/playerid_lookup)
+
+[statcast_pitchers](https://github.com/QMIND-Team/Sabermetrics/wiki/statcast_pitchers)
