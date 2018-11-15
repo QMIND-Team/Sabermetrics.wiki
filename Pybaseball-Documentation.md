@@ -1,0 +1,1 @@
+## A list of Pybaseball functions that details there inputs and outputs
