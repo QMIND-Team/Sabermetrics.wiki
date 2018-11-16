@@ -5,3 +5,6 @@
 [statcast_pitchers](https://github.com/QMIND-Team/Sabermetrics/wiki/statcast_pitchers)
 
 [pitching_stats](https://github.com/QMIND-Team/Sabermetrics/wiki/pitching_stats)
+
+[pitching_stats_bref](https://github.com/QMIND-Team/Sabermetrics/wiki/pitching_stats_bref)
+
