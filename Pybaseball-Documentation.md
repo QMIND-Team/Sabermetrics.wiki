@@ -8,3 +8,4 @@
 
 [pitching_stats_bref](https://github.com/QMIND-Team/Sabermetrics/wiki/pitching_stats_bref)
 
+[pitching_stats_range](https://github.com/QMIND-Team/Sabermetrics/wiki/pitching_stats_range)
