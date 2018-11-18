@@ -2,6 +2,8 @@ Information from each meeting will be posted here.
 
 ## Meeting List
 
+[Meeting 4: November 18th](https://github.com/QMIND-Team/Sabermetrics/wiki/Meeting-4:-November-18th-2018)
+
 [Meeting 3: November 13th](https://github.com/QMIND-Team/Sabermetrics/wiki/Meeting-3:-November-13th-2018)
 
 [Meeting 2: November 11th](https://github.com/QMIND-Team/Sabermetrics/wiki/Meeting-2:-November-11th-2018)
