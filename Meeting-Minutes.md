@@ -1,6 +1,7 @@
 Information from each meeting will be posted here.
 
 ## Meeting List
+[Meeting 7: December 2nd](https://github.com/QMIND-Team/Sabermetrics/wiki/Meeting-7:-December-2nd)
 
 [Meeting 6: November 25th](https://github.com/QMIND-Team/Sabermetrics/wiki/Meeting-6:-November-25th-2018)
 
