@@ -50,11 +50,11 @@
 
 •SO – Strike out 
 
-•GB – Games back/Games behind
+•GB – Number of groundballs hit
 
 •FB – Number of flyballs hit
 
-•LD – Line drive
+•LD – Number of line drives hit
 
 •IFFB – Infield flyball
 
