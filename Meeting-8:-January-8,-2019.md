@@ -24,3 +24,5 @@
         * Calculation 
         * Relation to Runs and conversion
     * Other research?
+* Naming conventions
+    * Either decide on them now or assign someone to make a list of them and enforce them
