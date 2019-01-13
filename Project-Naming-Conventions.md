@@ -4,3 +4,5 @@
 * Use `nameDF` in general for `DataFrames`
 * If the `DataFrame` is a parameter or doesn't need a name then use `df`.
 * Use `row(s)` and `column(s)` if the words appear by themselves and `colName`, `rowNumber`, etc. otherwise.
+* Use `dateRange` whenever `['yyyy-mm-dd','yyyy-mm-dd']` is used.
+* Import `data_query` as `dq`, `data_cleaning` as `dc`, etc.
