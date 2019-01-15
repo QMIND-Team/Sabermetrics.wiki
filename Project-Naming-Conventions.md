@@ -1,4 +1,6 @@
 * Use `snake_case` for file names and `camelCase` for function and variable names.
+* Use `PascalCase` for object instances and class names
+* Use the form `test_test_name` for testing functions
 * Variable names should make an attempt to indicate datatype for eg. `statsDF` for a `DataFrame` containing stats and `nameList` for a `list` containing names.
 * Import `pybaseball` as `bball`, `numpy` as `np`, and `pandas` as `pd`.
 * Use `nameDF` in general for `DataFrames`
