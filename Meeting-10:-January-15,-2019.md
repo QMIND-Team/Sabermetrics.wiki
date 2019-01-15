@@ -6,6 +6,7 @@
 * Simulator update
   * UML diagrams
   * Object oriented programming
+  * time and performance
   * Some overall design ideas
 * Neural Net update
 * QA with Adam
